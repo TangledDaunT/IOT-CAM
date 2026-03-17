@@ -1,0 +1,8 @@
+{
+  "name": "Room State & Productivity Tracker",
+  "description": "A browser-native app that uses computer vision and audio analysis to track room state, posture, and typing speed.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
